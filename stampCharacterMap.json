@@ -1,0 +1,24 @@
+{
+  "_comment": [
+    "表情与角色/分组手工映射表（支持热重载，修改后无需重启生效）。",
+    "键为表情资源名（支持写 stamp_bilibili01 或省略前缀 bilibili01，不区分大小写）。",
+    "值支持三种写法：",
+    "  1) 单个角色 ID：17",
+    "  2) 多个角色 ID（双人/多人表情）：[1, 5]",
+    "  3) 完整对象：{ \"characterIds\": [22], \"note\": \"说明\" } 或 { \"category\": \"npc\", \"specialGroup\": \"marina\" } 或 { \"category\": \"unclassified\", \"note\": \"无角色吉祥物\" }",
+    "当前 mappings 留空，仅在下方的 _examples 中保留若干示例。"
+  ],
+  "_examples": {
+    "stamp_bilibili01": 17,
+    "stamp_bilibili02": {
+      "characterIds": [22],
+      "note": "冰川纱夜 - 不愧是你"
+    },
+    "stamp_bilibili03": {
+      "category": "unclassified",
+      "note": "纯 B 站小电视冰棍，无邦邦角色"
+    },
+    "stamp_bilibili_multi_demo": [1, 5]
+  },
+  "mappings": {}
+}
